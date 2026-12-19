@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "version": "bab13840b34543559d0ca5839f74006d",
-  "as_of": "2026-12-15",
+  "version": "cab478cece1a4de48a96be74c2f6618f",
+  "as_of": "2026-12-19",
   "participants": [
     {
       "id": "tommy",
       "name": "Tommy",
-      "file": "data/tommy-bb17e1dd38baca9b.enc"
+      "file": "data/tommy-7084aad8eedd36e8.enc"
     },
     {
       "id": "juli",
       "name": "Juli",
-      "file": "data/juli-165a49620882002f.enc"
+      "file": "data/juli-9bc96af08e2d4b82.enc"
     },
     {
       "id": "pili",
       "name": "Pili",
-      "file": "data/pili-ed4987f4d6a63451.enc"
+      "file": "data/pili-0bae33a3b8d4e3b4.enc"
     }
   ]
 }
